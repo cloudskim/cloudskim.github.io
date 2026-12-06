@@ -3,7 +3,7 @@ title: Named Pipe or FIFO
 ---
 ### Pipe 
 
-It is `"|"` we are usually using with commands such as find, ls, etc. It's workflow is simply one direction meaning that it is working as long as the process that runs that command is running. It is also called unnamed pipe. 
+It is `|` we are usually using with commands such as find, ls, etc. It's workflow is simply one direction meaning that it is working as long as the process that runs that command is running. It is also called unnamed pipe. 
 
 ![](/assets/images/named-pipe-explained.png)
 
