@@ -12,6 +12,7 @@ For example, `ls /etc | grep ssh` --&gt; for this command, pipe stores the resul
 On the other hand, Named Pipe is a file with a name that can temporarily store text and other things.
 
 ```
+(Bind Shell)
 CLIENT                                HOST (mkfifo + nc + sh live here)
 ──────                                ─────────────────────────────────
 type "whoami"
