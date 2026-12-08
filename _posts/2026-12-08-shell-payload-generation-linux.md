@@ -6,8 +6,6 @@ For this task, we will continue using the target VM started in Task 2. If it's n
 
 Credentials
 
-Only needed if you are using your own machine.
-
 Username: shell
 
 Password: TryH4ckM3!
@@ -16,7 +14,11 @@ IP address: 10.48.165.111
 
 Connection via SSH: ssh [shell@10.48.165.111](mailto:shell@10.48.165.111)
 
+you would need one attacker machine and one victim, victim should open a simple webserver for webshell uploads.
+
 The web server for webshell uploads is accessible at [http://10.48.165.111](http://10.48.165.111).
+
+![image.png](/assets/images/image-12.png)
 
 Start a netcat listener before each exercise where we are catching a shell: nc -lvnp 4444
 
@@ -57,8 +59,6 @@ attacker@tryhackme:~$ python3 -m http.server 8000
 ```
 
 Then set up multi/handler in Metasploit:
-
-multi/handler
 
 ```
 attacker@tryhackme:~$ sudo msfconsole
